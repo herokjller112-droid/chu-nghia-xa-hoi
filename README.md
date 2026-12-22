@@ -1,2 +1,2 @@
-# Cong-tac-dang-cong-tac-chinh-tri-phan-3
-Cong tac dang cong tac chinh tri phan III
+# CHỦ NGHĨA XÃ HỘI
+CHỦ NGHĨA XÃ HỘI
